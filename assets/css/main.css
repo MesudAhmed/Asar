@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import "tailwindcss" theme(static);
+@import "@nuxt/ui-pro";
+
+@theme static {
+    --font-sans: 'Public Sans', sans-serif;
+
+    --breakpoint-3xl: 1920px;
+
+        --color-primary: #32646D; 
+        --color-info: #D9D9D9;
+        --color-Sequand: #E9983C;
+        --color-background: #D9D9D9;
+
+        --color-secondary: #E9983C;
+}
+
+input {
+    color: black !important;
+}
